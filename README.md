@@ -1,15 +1,15 @@
 # Portal Informasi Mutu RS · Prototipe UTAMA v2
 
-Prototipe interaktif Portal Informasi Mutu Rumah Sakit (Kemenkes RI) untuk iframe di keslan.kemkes.go.id/reputasirs. Satu file `index.html` tanpa dependensi, ditambah foto ilustrasi di folder `img/`.
+Prototipe interaktif Portal Informasi Mutu Rumah Sakit (Kemenkes RI) untuk iframe di keslan.kemkes.go.id/reputasirs. `index.html` menampilkan halaman Reputasi Rumah Sakit (bingkai situs Ditjen Kesehatan Lanjutan) dengan prototipe di dalam iframe 1076 × 765; prototipenya sendiri ada di `app.html` (tanpa dependensi), ditambah foto ilustrasi di folder `img/`.
 
 > **Semua angka adalah data simulasi** dan belum terhubung ke SATUSEHAT atau RS Online. Portal tidak menentukan RS "terbaik".
 
 ## Cara membuka
 
-- Buka `index.html` langsung di browser, atau
+- Buka `index.html` (dengan bingkai halaman) atau `app.html` (prototipe saja) langsung di browser, atau
 - aktifkan GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/root`).
 
-Rute: `#cari` (default), `#detail`, `#bandingkan`.
+Rute di `app.html`: `#cari` (default), `#detail`, `#bandingkan`.
 
 ## Isi prototipe
 
