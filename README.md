@@ -1,15 +1,35 @@
 # Portal Informasi Mutu RS · Prototipe UTAMA v2
 
-Prototipe interaktif portal informasi mutu rumah sakit (data simulasi), satu file `index.html` tanpa dependensi.
+Prototipe interaktif Portal Informasi Mutu Rumah Sakit (Kemenkes RI) untuk iframe di keslan.kemkes.go.id/reputasirs. Satu file `index.html` tanpa dependensi, ditambah foto ilustrasi di folder `img/`.
 
-Buka versi online melalui GitHub Pages: https://megatrisnaa.github.io/portal-mutu-rs/
+> **Semua angka adalah data simulasi** dan belum terhubung ke SATUSEHAT atau RS Online. Portal tidak menentukan RS "terbaik".
+
+## Cara membuka
+
+- Buka `index.html` langsung di browser, atau
+- aktifkan GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/root`).
+
+Rute: `#cari` (default), `#detail`, `#bandingkan`.
 
 ## Isi prototipe
 
-- **Cari RS** (`#cari`): pencarian nama RS dan lokasi acuan, filter (jarak, akreditasi, kepuasan, jenis, kepemilikan), peta yang bisa digeser dan di-zoom, foto RS dengan tampilan kosong untuk RS yang belum punya foto, dan baki perbandingan hingga 4 RS.
-- **Detail RS** (`#detail`): ringkasan mutu, SIRANAP, galeri foto (termasuk tampilan "Belum ada foto"), kontak, dan Indikator Nasional Mutu yang bisa dibuka-tutup, termasuk tampilan saat INM belum tersedia. Bar "Pratinjau prototipe" di atas halaman untuk berpindah varian.
-- **Bandingkan RS** (`#bandingkan`): perbandingan berdampingan informasi dasar, akreditasi, kepuasan pasien, kontak, dan INM yang bisa dibuka-tutup.
+- **Cari RS**
+  - Pencarian nama RS dan lokasi acuan.
+  - Chip filter Jarak, Akreditasi, dan Kepuasan.
+  - Panel samping "Semua filter" (Lainnya) dengan text input dropdown: Jarak, Akreditasi, Kepuasan pasien, Kepemilikan, dan Jenis RS.
+  - Jumlah RS dan Urutkan yang sticky di atas daftar.
+  - Peta yang bisa digeser dan di-zoom.
+  - Cart perbandingan full width (maks. 3 RS) di bawah filter.
+- **Detail RS**
+  - Tombol Kembali dan cart perbandingan yang sticky.
+  - Ringkasan mutu (akreditasi, kepuasan pasien, kepemilikan).
+  - Ketersediaan tempat tidur (SIRANAP), galeri foto, dan kontak.
+  - Indikator Nasional Mutu yang bisa dibuka-tutup, termasuk tampilan saat INM belum tersedia.
+- **Perbandingan RS**
+  - Kartu RS terpilih (foto, nama, Lihat Detail, hapus).
+  - Baris "Rumah Sakit" di setiap bagian.
+  - Perbandingan informasi dasar, akreditasi dan kepuasan pasien, kontak, dan INM.
 
-## Catatan
+## Desain
 
-Semua angka adalah data simulasi dan belum terhubung ke SATUSEHAT. Portal tidak menentukan RS "terbaik".
+Font Poppins. Komponen mengikuti design system di canvas (Button, Text Input, Dropdown, Selectable Chip).
