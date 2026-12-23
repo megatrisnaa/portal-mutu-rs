@@ -324,7 +324,7 @@ class Component extends DCLogic {
   }
   renderVals() {
     var v = this._vals();
-    var L = this.props.wrap ? { cari: 'KeslanCari.dc.html', detail: 'KeslanDetail.dc.html', band: 'KeslanBandingkan.dc.html' } : { cari: 'HiV4Cari.dc.html', detail: 'HiV4Detail.dc.html', band: 'HiV4Bandingkan.dc.html' };
+    var L = this.props.wrap ? { cari: '#cari', detail: '#detail', band: '#bandingkan' } : { cari: '#cari', detail: '#detail', band: '#bandingkan' };
     v.lnk = L;
     ['results', 'cols', 'emptySlots'].forEach(function (k) { if (Array.isArray(v[k])) v[k] = v[k].map(function (it) { var o = {}; for (var p in it) o[p] = it[p]; o.lnk = L; return o; }); });
     return v;
@@ -509,7 +509,7 @@ class Component extends DCLogic {
   }
   renderVals() {
     var v = this._vals();
-    var L = this.props.wrap ? { cari: 'KeslanCari.dc.html', detail: 'KeslanDetail.dc.html', band: 'KeslanBandingkan.dc.html' } : { cari: 'HiV4Cari.dc.html', detail: 'HiV4Detail.dc.html', band: 'HiV4Bandingkan.dc.html' };
+    var L = this.props.wrap ? { cari: '#cari', detail: '#detail', band: '#bandingkan' } : { cari: '#cari', detail: '#detail', band: '#bandingkan' };
     v.lnk = L;
     ['results', 'cols', 'emptySlots'].forEach(function (k) { if (Array.isArray(v[k])) v[k] = v[k].map(function (it) { var o = {}; for (var p in it) o[p] = it[p]; o.lnk = L; return o; }); });
     return v;
@@ -594,7 +594,7 @@ class Component extends DCLogic {
   }
   renderVals() {
     var v = this._vals();
-    var L = this.props.wrap ? { cari: 'KeslanCari.dc.html', detail: 'KeslanDetail.dc.html', band: 'KeslanBandingkan.dc.html' } : { cari: 'HiV4Cari.dc.html', detail: 'HiV4Detail.dc.html', band: 'HiV4Bandingkan.dc.html' };
+    var L = this.props.wrap ? { cari: '#cari', detail: '#detail', band: '#bandingkan' } : { cari: '#cari', detail: '#detail', band: '#bandingkan' };
     v.lnk = L;
     ['results', 'cols', 'emptySlots'].forEach(function (k) { if (Array.isArray(v[k])) v[k] = v[k].map(function (it) { var o = {}; for (var p in it) o[p] = it[p]; o.lnk = L; return o; }); });
     return v;
